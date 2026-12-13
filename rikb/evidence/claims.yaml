@@ -1,0 +1,115 @@
+---
+claims:
+  - id: CLAIM-001
+    statement: Project README is tracked at README.md.
+    claim_type: documentation
+    state: observed
+    source_ids:
+      - SRC-002
+    evidence_ids:
+      - EVID-002
+    verification_ids:
+      - VERIF-001
+    confidence: High
+    temporal:
+      observed_at: '2026-12-13T18:49:40Z'
+      valid_for_source_commit: 0c8b000e350a5b264286fffed5a5d972ddb03f3c
+  - id: CLAIM-002
+    statement: Terraform input declarations is tracked at dashboard-basic/terraform/variables.tf.
+    claim_type: architecture
+    state: observed
+    source_ids:
+      - SRC-003
+    evidence_ids:
+      - EVID-003
+    verification_ids:
+      - VERIF-002
+    confidence: High
+    temporal:
+      observed_at: '2026-12-13T18:49:40Z'
+      valid_for_source_commit: 0c8b000e350a5b264286fffed5a5d972ddb03f3c
+  - id: CLAIM-003
+    statement: Node package manifest is tracked at dashboard-basic/dashboard/package.json.
+    claim_type: architecture
+    state: observed
+    source_ids:
+      - SRC-004
+    evidence_ids:
+      - EVID-004
+    verification_ids:
+      - VERIF-003
+    confidence: High
+    temporal:
+      observed_at: '2026-12-13T18:49:40Z'
+      valid_for_source_commit: 0c8b000e350a5b264286fffed5a5d972ddb03f3c
+  - id: CLAIM-004
+    statement: React component module is tracked at dashboard-basic/dashboard/src/App.jsx.
+    claim_type: architecture
+    state: observed
+    source_ids:
+      - SRC-005
+    evidence_ids:
+      - EVID-005
+    verification_ids:
+      - VERIF-004
+    confidence: High
+    temporal:
+      observed_at: '2026-12-13T18:49:40Z'
+      valid_for_source_commit: 0c8b000e350a5b264286fffed5a5d972ddb03f3c
+  - id: CLAIM-005
+    statement: Subproject README is tracked at dashboard-basic/README.md.
+    claim_type: documentation
+    state: observed
+    source_ids:
+      - SRC-006
+    evidence_ids:
+      - EVID-006
+    verification_ids:
+      - VERIF-005
+    confidence: High
+    temporal:
+      observed_at: '2026-12-13T18:49:40Z'
+      valid_for_source_commit: 0c8b000e350a5b264286fffed5a5d972ddb03f3c
+  - id: CLAIM-006
+    statement: Subproject README is tracked at dashboard-starter/README.md.
+    claim_type: documentation
+    state: observed
+    source_ids:
+      - SRC-007
+    evidence_ids:
+      - EVID-007
+    verification_ids:
+      - VERIF-006
+    confidence: High
+    temporal:
+      observed_at: '2026-12-13T18:49:40Z'
+      valid_for_source_commit: 0c8b000e350a5b264286fffed5a5d972ddb03f3c
+  - id: CLAIM-007
+    statement: The source revision contains 317 regular tracked files.
+    claim_type: documentation
+    state: observed
+    source_ids:
+      - SRC-001
+    evidence_ids:
+      - EVID-001
+    verification_ids:
+      - VERIF-007
+    confidence: High
+    temporal:
+      observed_at: '2026-12-13T18:49:40Z'
+      valid_for_source_commit: 0c8b000e350a5b264286fffed5a5d972ddb03f3c
+  - id: CLAIM-008
+    statement: The README introduction mentions dashboards, deployment, DevSecOps, Terraform,
+      automation.
+    claim_type: documentation
+    state: observed
+    source_ids:
+      - SRC-002
+    evidence_ids:
+      - EVID-002
+    verification_ids:
+      - VERIF-008
+    confidence: High
+    temporal:
+      observed_at: '2026-12-13T18:49:40Z'
+      valid_for_source_commit: 0c8b000e350a5b264286fffed5a5d972ddb03f3c

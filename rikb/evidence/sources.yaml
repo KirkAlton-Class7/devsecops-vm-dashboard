@@ -1,0 +1,49 @@
+---
+sources:
+  - id: SRC-001
+    type: git_metadata
+    version_or_commit: 0c8b000e350a5b264286fffed5a5d972ddb03f3c
+    related_evidence:
+      - EVID-001
+  - id: SRC-002
+    type: documentation
+    version_or_commit: 0c8b000e350a5b264286fffed5a5d972ddb03f3c
+    related_evidence:
+      - EVID-002
+    repo_relative_path: README.md
+    git_blob: 53169bd2624df634111c8a934df194b5aef4dc0c
+  - id: SRC-003
+    type: infrastructure
+    version_or_commit: 0c8b000e350a5b264286fffed5a5d972ddb03f3c
+    related_evidence:
+      - EVID-003
+    repo_relative_path: dashboard-basic/terraform/variables.tf
+    git_blob: 0da451bccae22a425f09ac1bc6d5b1e36ee3b0bd
+  - id: SRC-004
+    type: manifest
+    version_or_commit: 0c8b000e350a5b264286fffed5a5d972ddb03f3c
+    related_evidence:
+      - EVID-004
+    repo_relative_path: dashboard-basic/dashboard/package.json
+    git_blob: 11d550cab0744ad42b810e98fcbe848c02be7e07
+  - id: SRC-005
+    type: source
+    version_or_commit: 0c8b000e350a5b264286fffed5a5d972ddb03f3c
+    related_evidence:
+      - EVID-005
+    repo_relative_path: dashboard-basic/dashboard/src/App.jsx
+    git_blob: 221a2196df7ed758a2c9ec512d395d60b657b7a8
+  - id: SRC-006
+    type: subproject_docs
+    version_or_commit: 0c8b000e350a5b264286fffed5a5d972ddb03f3c
+    related_evidence:
+      - EVID-006
+    repo_relative_path: dashboard-basic/README.md
+    git_blob: 3d09be9e1955eb33d0e56aaf0f66c9907056bf8f
+  - id: SRC-007
+    type: subproject_docs
+    version_or_commit: 0c8b000e350a5b264286fffed5a5d972ddb03f3c
+    related_evidence:
+      - EVID-007
+    repo_relative_path: dashboard-starter/README.md
+    git_blob: 2ecd7ca4753f4c845f70d73e3e235474fc5d4f58

@@ -1,0 +1,44 @@
+---
+components:
+  - id: COMP-001
+    type: documentation
+    name: Project README
+    repo_relative_path: README.md
+    evidence:
+      - EVID-002
+    file_id: FILE-001
+  - id: COMP-002
+    type: infrastructure
+    name: Terraform input declarations
+    repo_relative_path: dashboard-basic/terraform/variables.tf
+    evidence:
+      - EVID-003
+    file_id: FILE-002
+  - id: COMP-003
+    type: manifest
+    name: Node package manifest
+    repo_relative_path: dashboard-basic/dashboard/package.json
+    evidence:
+      - EVID-004
+    file_id: FILE-003
+  - id: COMP-004
+    type: source
+    name: React component module
+    repo_relative_path: dashboard-basic/dashboard/src/App.jsx
+    evidence:
+      - EVID-005
+    file_id: FILE-004
+  - id: COMP-005
+    type: subproject_docs
+    name: Subproject README
+    repo_relative_path: dashboard-basic/README.md
+    evidence:
+      - EVID-006
+    file_id: FILE-005
+  - id: COMP-006
+    type: subproject_docs
+    name: Subproject README
+    repo_relative_path: dashboard-starter/README.md
+    evidence:
+      - EVID-007
+    file_id: FILE-006

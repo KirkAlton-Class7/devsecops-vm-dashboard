@@ -1,0 +1,30 @@
+---
+id: REPO-001
+type: repository
+name: devsecops-vm-dashboard
+purpose: The README introduction mentions dashboards, deployment, DevSecOps, Terraform,
+  automation.
+repository_type:
+  - infrastructure as code
+  - package-based project
+languages_by_file_extension:
+  JavaScript: 74
+  Terraform: 32
+  Markdown: 20
+  Shell: 15
+  Python: 3
+  HTML: 2
+source_commit: 0c8b000e350a5b264286fffed5a5d972ddb03f3c
+confidence: High for source presence
+evidence:
+  - EVID-001
+  - EVID-002
+  - EVID-003
+  - EVID-004
+  - EVID-005
+  - EVID-006
+  - EVID-007
+unverified:
+  - Runtime configuration
+  - Deployed services
+  - Operational maturity

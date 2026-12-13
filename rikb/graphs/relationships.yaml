@@ -1,0 +1,20 @@
+---
+relationships:
+  - source_id: REPO-001
+    relationship_type: contains
+    target_id: COMP-001
+  - source_id: REPO-001
+    relationship_type: contains
+    target_id: COMP-002
+  - source_id: REPO-001
+    relationship_type: contains
+    target_id: COMP-003
+  - source_id: REPO-001
+    relationship_type: contains
+    target_id: COMP-004
+  - source_id: REPO-001
+    relationship_type: contains
+    target_id: COMP-005
+  - source_id: REPO-001
+    relationship_type: contains
+    target_id: COMP-006
