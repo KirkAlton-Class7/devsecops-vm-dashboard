@@ -73,3 +73,6 @@ node_modules/
 dist/
 .env
 *.log
+
+# Build Lambda layer dependencies locally.
+**/terraform/lambda/layers/**/site-packages/
